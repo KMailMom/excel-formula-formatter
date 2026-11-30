@@ -108,7 +108,7 @@ selected), then press the shortcut.
 
 ## Development
 
-Prerequisites: Microsoft 365 Excel (desktop), Node.js 18+ and npm.
+Prerequisites: Microsoft 365 Excel (desktop), Node.js 22.15+ and npm.
 
 ```
 npm install
