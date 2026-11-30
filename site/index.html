@@ -36,12 +36,15 @@
       <li>Download <a href="install.cmd" download>install.cmd</a>. If your browser asks, choose <em>Keep</em>.</li>
       <li>Double-click it. If Windows shows "Windows protected your PC", click <em>More info</em> &gt; <em>Run anyway</em>.
         That warning appears for any downloaded file that isn't signed by a paid certificate.</li>
-      <li>Close all Excel windows and start Excel again. A <strong>Formula Formatter</strong> tab appears on the ribbon.</li>
+      <li>Close all Excel windows and start Excel again.</li>
+      <li>Go to <strong>Home</strong> &gt; <strong>Add-ins</strong> and choose <strong>Formula Formatter for Excel</strong> under
+        <em>Developer Add-ins</em>. The <strong>Formula Formatter</strong> tab then appears on the ribbon.</li>
     </ol>
     <p class="small">Want to see what it does first? Right-click the file &gt; <em>Edit</em> (or open it in Notepad). It is a short, readable script, not a program.</p>
 
     <p><strong>Option B: one line in PowerShell.</strong> Open <strong>PowerShell</strong> (Start menu, type "PowerShell"), paste this and press Enter:</p>
     <pre><code>irm __BASE_URL__install.ps1 | iex</code></pre>
+    <p>Then restart Excel and add it from <strong>Home</strong> &gt; <strong>Add-ins</strong> &gt; <em>Developer Add-ins</em>, as in step 4 above.</p>
 
     <p class="small"><strong>What the script changes:</strong> it saves <code>manifest.xml</code> to
       <code>%LOCALAPPDATA%\ExcelFormulaFormatter\</code> and adds one value under
@@ -57,7 +60,7 @@
     <pre><code>curl -fsSL __BASE_URL__install-mac.sh | sh</code></pre>
     <p><strong>Option B: by hand.</strong> Download <a href="manifest.xml" download="excel-formula-formatter.xml">the manifest</a> and copy it into
       <code>~/Library/Containers/com.microsoft.Excel/Data/Documents/wef/</code> (create the <code>wef</code> folder if it doesn't exist).</p>
-    <p>Quit Excel (Cmd+Q) and start it again. If the tab doesn't appear: <strong>Home</strong> &gt; <strong>Add-ins</strong>, then pick the add-in under <em>Developer Add-ins</em>.</p>
+    <p>Quit Excel (Cmd+Q) and start it again. Then go to <strong>Home</strong> &gt; <strong>Add-ins</strong> and choose the add-in under <em>Developer Add-ins</em>.</p>
     <p class="small"><strong>Uninstall:</strong> delete <code>excel-formula-formatter.xml</code> from that <code>wef</code> folder.</p>
   </div>
 
