@@ -53,7 +53,8 @@ irm https://kmailmom.github.io/excel-formula-formatter/install.ps1 | iex
 curl -fsSL https://kmailmom.github.io/excel-formula-formatter/install-mac.sh | sh
 ```
 
-Then restart Excel; a **Formula Formatter** tab appears on the ribbon. Excel on the web and
+Then restart Excel, go to **Home > Add-ins** and choose **Formula Formatter for Excel** under
+*Developer Add-ins*. The **Formula Formatter** tab then appears on the ribbon. Excel on the web and
 Microsoft 365 admin deployment are covered on the install page.
 
 Want to read before running? The installers are short: [`install/install.ps1`](install/install.ps1)

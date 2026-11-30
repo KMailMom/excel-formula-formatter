@@ -38,8 +38,11 @@ New-Item -Path $RegKey -Force | Out-Null
 New-ItemProperty -Path $RegKey -Name $AddinId -Value $Manifest -PropertyType String -Force | Out-Null
 
 Write-Host "Installed version $($xml.OfficeApp.Version)." -ForegroundColor Green
+Write-Host ''
 if (Get-Process -Name EXCEL -ErrorAction SilentlyContinue) {
-    Write-Host 'Excel is running: close ALL Excel windows and start Excel again.' -ForegroundColor Yellow
+    Write-Host '1. Excel is running: close ALL Excel windows, then start Excel again.' -ForegroundColor Yellow
 } else {
-    Write-Host 'Start Excel. A "Formula Formatter" tab appears on the ribbon.'
+    Write-Host '1. Start Excel.'
 }
+Write-Host '2. Go to Home > Add-ins and choose "Formula Formatter for Excel" under Developer Add-ins.'
+Write-Host '3. The "Formula Formatter" tab then appears on the ribbon.'
